@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Universo Taylor Swift</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5 bg-rosa-claro">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/logo-taylor.png" alt="Logo Taylor Swift" class="nav-img" loading="lazy">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#biografia">Biografia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-pink fw-bold" aria-expanded="false">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-pink fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-pink fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-pink fw-bold" aria-label="Alternar o contraste de cores"><i class="bi bi-shadows"></i></button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <!-- INÍCIO -->
+        <section id="inicio" class="my-5">
+            <div class="d-flex justify-content-between align-items-center flex-column flex-md-row">
+                <div class="esquerda-conteudo text-center text-md-start">
+                    <h1 class="display-4 text-pink fw-bold">Bem-vindos ao universo de</h1>
+                    <img src="img/taylor-logo.png" alt="Taylor Swift Logo" class="mb-3" width="400" height="200" loading="lazy">
+                    <a href="#biografia" class="btn btn-pink btn-lg fw-semibold">Quero conhecer!</a>
+                </div>
+                <img src="img/taylor-principal.png" alt="Foto da Taylor Swift em um show, com microfone na mão e expressão intensa" class="img-fluid mt-4 mt-md-0 rounded shadow-lg" width="400" loading="lazy">
+            </div>
+        </section>
+
+        <!-- BIOGRAFIA -->
+        <section id="biografia" class="my-5 pt-5" tabindex="0" aria-label="Seção sobre a biografia de Taylor Swift">
+            <div class="container d-flex align-items-center flex-column flex-md-row">
+                <div class="col-md-5 text-center mb-4 mb-md-0">
+                    <img src="img/taylor-bio.jpg" class="rounded-circle img-fluid" width="300" height="300" alt="Taylor Swift sorrindo, com fundo rosa" loading="lazy">
+                </div>
+                <div class="col-md-7">
+                    <h2 class="text-pink">Quem é Taylor Swift?</h2>
+                    <p>Taylor Alison Swift é uma cantora, compositora, atriz e diretora norte-americana. Nascida em 13 de dezembro de 1989, começou sua carreira na música country e rapidamente conquistou o mundo com suas letras pessoais e melódicas. Com diversos prêmios Grammy, Taylor é conhecida por sua versatilidade musical, passando pelo pop, folk, rock e indie. Seus álbuns como *1989*, *Red*, *Folklore* e *Midnights* marcaram gerações.</p>
+                    <p>Mais do que uma artista, Taylor é um ícone cultural, engajada em causas sociais, conhecida por seu carinho pelos fãs e por narrar sua própria história com autenticidade. Fonte: Wikipédia</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens da Taylor Swift">
+            <h2 class="text-center pt-5 text-pink">Galeria</h2>
+            <div class="container p-3 mt-3">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4 mb-4">
+                        <img src="img/taylor1.jpg" alt="Taylor em performance ao vivo" class="img-fluid rounded-5 shadow-sm" loading="lazy">
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <img src="img/taylor2.jpg" alt="Taylor em premiação com vestido brilhante" class="img-fluid rounded-5 shadow-sm" loading="lazy">
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <img src="img/taylor3.jpg" alt="Taylor em ensaio fotográfico para o álbum Red" class="img-fluid rounded-5 shadow-sm" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-10 bg-light rounded-5 p-4 shadow formulario">
+                    <h2 class="mb-3 text-center text-pink">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-3" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-pink btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 bg-rosa-escuro text-white">
+        <p class="mb-1">Siga nas redes sociais:</p>
+        <i class="bi bi-instagram mx-2"></i>
+        <i class="bi bi-tiktok mx-2"></i>
+        <i class="bi bi-twitter-x mx-2"></i>
+        <p class="mt-3">Desenvolvido por Bruna Muricy — Projeto fictício sobre Taylor Swift.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

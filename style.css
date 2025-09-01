@@ -1,0 +1,251 @@
+/* Fonte personalizada */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+/* Definição das cores do tema */
+:root {
+    --rosa-claro: #F8D7DD;
+    --rosa-medio: #F8A5C2;
+    --rosa-escuro: #F25278;
+    --azul-escuro: #0c349e; /* Para contrastes */
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #F25278;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--rosa-claro); /* Fundo suave em tom claro de rosa */
+    color: var(--rosa-escuro); /* Texto em rosa escuro */
+    line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--rosa-claro); /* Fundo claro para o header */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
+
+.nav-link {
+    color: var(--rosa-escuro);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--rosa-medio); /* Efeito de hover suave */
+}
+
+/* Seção de início */
+.inicio-fundo {
+    background-image: url('img/TAYLOR_BG.jpg'); /* Insira aqui a imagem de fundo */
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 20rem;
+    width: 40rem;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    z-index: 2;
+}
+
+.botao-inicio {
+    background-color: var(--rosa-escuro);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    color: white;
+    font-weight: bold;
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--rosa-escuro);
+}
+
+/* Seção de biografia */
+#VanGogh {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/flor-removebg-preview.png') top right no-repeat,
+        url('img/flor-esquerda-removebg-preview.png') bottom left no-repeat;
+    background-size: 180px 180px;
+    background-color: var(--rosa-claro); /* Fundo suave para seção */
+}
+
+#VanGogh h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--rosa-escuro);
+}
+
+#VanGogh .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Galeria */
+#galeria {
+    background-color: #FAF4F4;
+    padding: 2rem 0;
+}
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita-removebg-preview.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#galeria h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--rosa-escuro);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Formulário de Contato */
+#contato {
+    background-image: url('img/TAYLOR_BG_2.jpg'); /* Outra imagem de fundo */
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario button {
+    background-color: var(--rosa-escuro);
+    border: none;
+    font-weight: bold;
+    color: white;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 30px;
+    transition: background-color 0.3s;
+}
+
+.formulario button:hover {
+    background-color: var(--rosa-medio); /* Efeito de hover no botão */
+}
+
+.form-control {
+    background-color: #F1EDEF;
+    border: none;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.form-control:focus {
+    border-color: var(--rosa-escuro);
+    box-shadow: 0 0 5px var(--rosa-escuro);
+}
+
+/* Menu de Acessibilidade */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    background-color: var(--rosa-escuro);
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.opcoes-acessibilidade button:hover {
+    background-color: var(--rosa-medio);
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+/* Modo de Alto Contraste */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste #VanGogh {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .fundo-galeria {
+    background: none;
+}
+
